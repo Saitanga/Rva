@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GE ELEC 3 Portfolio — Daves Andrew Villapa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Bebas+Neue&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- BACKGROUND -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-overlay"></div>
+  <div class="vignette"></div>
+  <div class="noise"></div>
+  <div class="scanlines"></div>
+
+  <!-- BOOT SCREEN -->
+  <div id="boot-screen">
+    <div class="boot-logo">
+      <span class="boot-v">V</span>
+      <div class="boot-lines">
+        <div class="boot-line"></div>
+        <div class="boot-line"></div>
+        <div class="boot-line"></div>
+      </div>
+    </div>
+    <div class="boot-text">INITIALIZING PORTFOLIO...</div>
+    <div class="boot-bar-track"><div class="boot-bar-fill" id="boot-bar"></div></div>
+    <div class="boot-code" id="boot-code">LOADING ASSETS</div>
+  </div>
+
+  <!-- TOPBAR -->
+  <header id="topbar">
+    <div class="topbar-left">
+      <svg class="val-logo" viewBox="0 0 32 32" fill="none">
+        <path d="M2 4 L18 4 L30 28 L14 28 Z" fill="#FF4655"/>
+        <path d="M10 4 L26 4 L30 28 L22 28 Z" fill="#1a0a0c"/>
+      </svg>
+      <div class="topbar-brand">
+        <span class="topbar-title">PORT<em>FOLIO</em></span>
+        <span class="topbar-episode">GE ELEC 3 /// READING VISUAL ARTS</span>
+      </div>
+    </div>
+    <div class="topbar-center">
+      <div class="nav-indicator" id="nav-indicator">COVER PAGE</div>
+    </div>
+    <div class="topbar-right">
+      <div class="topbar-badge">
+        <span class="badge-dot"></span>
+        <span class="badge-label">Live</span>
+      </div>
+      <div class="topbar-divider"></div>
+      <div class="topbar-rank">
+        <span class="rank-icon">✦</span>
+        <span class="rank-label">University of Eastern Pangasinan</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- SIDE DECORATION -->
+  <div class="side-deco left-deco">
+    <div class="deco-line"></div>
+    <div class="deco-dot"></div>
+    <div class="deco-line short"></div>
+  </div>
+
+  <!-- MAIN APP -->
+  <div id="app">
+
+    <!-- LEFT NAV -->
+    <nav id="nav">
+      <div class="nav-top-accent"></div>
+
+      <div class="nav-item active" data-section="cover" data-index="0">
+        <div class="nav-pip"></div>
+        <div class="nav-content">
+          <span class="nav-key">01</span>
+          <span class="nav-label">COVER</span>
+          <span class="nav-sub">COVER PAGE</span>
+        </div>
+        <div class="nav-highlight"></div>
+      </div>
+
+      <div class="nav-item" data-section="toc" data-index="1">
+        <div class="nav-pip"></div>
+        <div class="nav-content">
+          <span class="nav-key">02</span>
+          <span class="nav-label">INDEX</span>
+          <span class="nav-sub">TABLE OF CONTENTS</span>
+        </div>
+        <div class="nav-highlight"></div>
+      </div>
+
+      <div class="nav-item" data-section="statement" data-index="2">
+        <div class="nav-pip"></div>
+        <div class="nav-content">
+          <span class="nav-key">03</span>
+          <span class="nav-label">STATEMENT</span>
+          <span class="nav-sub">ARTIST PROFILE</span>
+        </div>
+        <div class="nav-highlight"></div>
+      </div>
+
+      <div class="nav-item" data-section="modules" data-index="3">
+        <div class="nav-pip"></div>
+        <div class="nav-content">
+          <span class="nav-key">04</span>
+          <span class="nav-label">MODULES</span>
+          <span class="nav-sub">11 OUTPUTS</span>
+        </div>
+        <div class="nav-highlight"></div>
+      </div>
+
+      <div class="nav-item" data-section="process" data-index="4">
+        <div class="nav-pip"></div>
+        <div class="nav-content">
+          <span class="nav-key">05</span>
+          <span class="nav-label">PROCESS</span>
+          <span class="nav-sub">DOCUMENTATION</span>
+        </div>
+        <div class="nav-highlight"></div>
+      </div>
+
+      <div class="nav-item" data-section="contact" data-index="5">
+        <div class="nav-pip"></div>
+        <div class="nav-content">
+          <span class="nav-key">06</span>
+          <span class="nav-label">CONTACT</span>
+          <span class="nav-sub">GET IN TOUCH</span>
+        </div>
+        <div class="nav-highlight"></div>
+      </div>
+
+      <div class="nav-bottom">
+        <div class="nav-bottom-line"></div>
+        <span class="nav-hint">↑ ↓ NAVIGATE</span>
+      </div>
+    </nav>
+
+    <!-- CONTENT -->
+    <main id="content">
+
+      <!-- ════════════════════════════════════════════
+           01 — COVER PAGE
+      ════════════════════════════════════════════ -->
+      <section id="cover" class="section active">
+        <div class="home-layout">
+          <div class="home-left">
+            <div class="home-agent-tag">
+              <span class="tag-bracket">[</span>
+              <span class="tag-text">GE ELEC 3 // READING VISUAL ARTS // FINALS</span>
+              <span class="tag-bracket">]</span>
+            </div>
+            <h1 class="home-name">
+              <span class="name-line1">Daves Andrew</span>
+              <span class="name-line2">Villapa<em>.</em></span>
+            </h1>
+            <div class="home-role-row">
+              <div class="role-bar"></div>
+              <span class="home-role">DIGITAL ARTIST · BSIT STUDENT</span>
+            </div>
+            <p class="home-desc">
+              A visual arts portfolio documenting creative growth across 11 modules —
+              from digital collage and observational drawing to Filipino-inspired design and infographics.
+            </p>
+
+            <!-- Cover info grid -->
+            <div class="cover-meta">
+              <div class="cm-row">
+                <div class="cm-item">
+                  <span class="cm-label">// COURSE</span>
+                  <span class="cm-val">GE ELEC 3 — Reading Visual Arts</span>
+                </div>
+                <div class="cm-item">
+                  <span class="cm-label">// BLOCK </span>
+                  <span class="cm-val">H · BSIT</span>
+                </div>
+              </div>
+              <div class="cm-row">
+                <div class="cm-item">
+                  <span class="cm-label">// SCHOOL</span>
+                  <span class="cm-val">University of Eastern Pangasinan</span>
+                </div>
+                <div class="cm-item">
+                  <span class="cm-label">// CONTACT</span>
+                  <span class="cm-val">davesvillapa8@email.com</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="home-stats">
+              <div class="stat-item">
+                <div class="stat-num" data-count="11">0</div>
+                <div class="stat-label">MODULES</div>
+              </div>
+              <div class="stat-sep"></div>
+              <div class="stat-item">
+                <div class="stat-num" data-count="3">0</div>
+                <div class="stat-label">PROCESS DOCS</div>
+              </div>
+              <div class="stat-sep"></div>
+              <div class="stat-item">
+                <div class="stat-num" data-count="2026">0</div>
+                <div class="stat-label">YEAR</div>
+              </div>
+            </div>
+
+            <div class="home-ctas">
+              <button class="btn-primary" data-goto="modules">
+                <span class="btn-corner tl"></span>
+                <span class="btn-corner br"></span>
+                VIEW MODULES
+                <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+              </button>
+              <button class="btn-secondary" data-goto="statement">
+                ARTIST STATEMENT
+              </button>
+            </div>
+          </div>
+
+          <div class="home-right">
+            <div class="showcase-frame" id="showcase-frame">
+              <div class="pf-corner pf-tl"></div>
+              <div class="pf-corner pf-tr"></div>
+              <div class="pf-corner pf-bl"></div>
+              <div class="pf-corner pf-br"></div>
+              <div class="pf-scanline"></div>
+              <div class="pf-top-bar">
+                <span class="pf-top-label">// MODULE PREVIEW</span>
+                <span class="pf-top-id" id="sc-index">01 / 11</span>
+              </div>
+              <div class="sc-art-wrap" id="sc-art-wrap">
+                <div class="sc-art-inner" id="sc-art-inner"></div>
+                <div class="sc-art-glitch" id="sc-glitch"></div>
+              </div>
+              <div class="sc-info-plate" id="sc-info-plate">
+                <div class="sc-info-left">
+                  <span class="sc-tag" id="sc-tag">MODULE</span>
+                  <span class="sc-title" id="sc-title">LOADING...</span>
+                </div>
+                <div class="sc-info-right">
+                  <span class="sc-medium" id="sc-medium">Digital</span>
+                </div>
+              </div>
+              <div class="sc-controls">
+                <button class="sc-btn" id="sc-prev">
+                  <svg width="10" height="10" viewBox="0 0 10 10"><path d="M7 1L3 5l4 4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                </button>
+                <div class="sc-dots" id="sc-dots"></div>
+                <button class="sc-btn" id="sc-shuffle">
+                  <svg width="12" height="12" viewBox="0 0 12 12"><path d="M1 3h2l2 3-2 3H1M11 3H9L7 6l2 3h2M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.2" fill="none" stroke-linecap="round"/></svg>
+                </button>
+                <button class="sc-btn" id="sc-next">
+                  <svg width="10" height="10" viewBox="0 0 10 10"><path d="M3 1l4 4-4 4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                </button>
+              </div>
+              <div class="sc-thumbs" id="sc-thumbs"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════════════════
+           02 — TABLE OF CONTENTS
+      ════════════════════════════════════════════ -->
+      <section id="toc" class="section">
+        <div class="section-header">
+          <div class="sh-left">
+            <span class="sh-num">02</span>
+            <div class="sh-title-group">
+              <h2 class="sh-title">INDEX</h2>
+              <span class="sh-sub">TABLE OF CONTENTS</span>
+            </div>
+          </div>
+          <div class="sh-right"><div class="sh-tag">6 SECTIONS</div></div>
+        </div>
+        <div class="toc-layout">
+          <div class="toc-col">
+            <div class="toc-heading">// PORTFOLIO SECTIONS</div>
+            <div id="toc-entries"></div>
+          </div>
+          <div class="toc-col">
+            <div class="toc-heading">// MODULE OUTPUTS</div>
+            <div id="toc-modules"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════════════════
+           03 — ARTIST STATEMENT
+      ════════════════════════════════════════════ -->
+      <section id="statement" class="section">
+        <div class="section-header">
+          <div class="sh-left">
+            <span class="sh-num">03</span>
+            <div class="sh-title-group">
+              <h2 class="sh-title">STATEMENT</h2>
+              <span class="sh-sub">ARTIST PROFILE</span>
+            </div>
+          </div>
+          <div class="sh-right"><div class="sh-tag">~180 WORDS</div></div>
+        </div>
+        <div class="statement-layout">
+          <div class="stmt-left">
+            <div class="val-panel">
+              <div class="vp-header"><span class="vp-icon">◈</span>ARTIST ID</div>
+              <div class="vp-body">
+                <!-- ════════════════════════════════
+                     📸 PHOTO SLOT — Profile Photo
+                     ────────────────────────────────
+                     Replace the div below with:
+                     <img src="images/profile.jpg"
+                          alt="Daves Andrew Villapa"
+                          class="profile-photo"/>
+                ════════════════════════════════ -->
+                <img src="images/dibs (1).jpg"
+                          alt="Daves Andrew Villapa"
+                          class="profile-photo"/>
+                <div class="profile-name">Daves Andrew Villapa</div>
+                <div class="profile-role">Digital Artist · BSIT</div>
+                <div class="profile-tags">
+                  <span class="ptag">GE ELEC 3</span>
+                  <span class="ptag">BLOCK H</span>
+                  <span class="ptag">UEP</span>
+                </div>
+              </div>
+            </div>
+            <div class="val-panel" style="margin-top:12px">
+              <div class="vp-header"><span class="vp-icon">◈</span>CREATIVE SKILLS</div>
+              <div class="vp-body">
+                <div class="skill-list" id="stmt-skills">
+                  <div class="skill-item" data-w="88">
+                    <div class="si-top"><span class="si-name">Canva</span><span class="si-pct">88</span></div>
+                    <div class="si-track"><div class="si-fill"></div></div>
+                  </div>
+                  <div class="skill-item" data-w="82">
+                    <div class="si-top"><span class="si-name">Photo Editing</span><span class="si-pct">82</span></div>
+                    <div class="si-track"><div class="si-fill"></div></div>
+                  </div>
+                  <div class="skill-item" data-w="75">
+                    <div class="si-top"><span class="si-name">Layout & Design</span><span class="si-pct">75</span></div>
+                    <div class="si-track"><div class="si-fill"></div></div>
+                  </div>
+                  <div class="skill-item" data-w="70">
+                    <div class="si-top"><span class="si-name">Sketch</span><span class="si-pct">70</span></div>
+                    <div class="si-track"><div class="si-fill"></div></div>
+                  </div>
+                  <div class="skill-item" data-w="65">
+                    <div class="si-top"><span class="si-name">Pattern Design</span><span class="si-pct">65</span></div>
+                    <div class="si-track"><div class="si-fill"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="val-panel" style="margin-top:12px">
+              <div class="vp-header"><span class="vp-icon">◈</span>TOOLS USED</div>
+              <div class="vp-body tools-grid">
+                <div class="tool-chip">Photoshop</div>
+                <div class="tool-chip">Canva</div>
+                <div class="tool-chip">Figma</div>
+                <div class="tool-chip">Camera</div>
+              </div>
+            </div>
+          </div>
+          <div class="stmt-right">
+            <div class="val-panel">
+              <div class="vp-header"><span class="vp-icon">◈</span>ARTIST STATEMENT</div>
+              <div class="vp-body">
+                <p class="statement-text">
+                 Honestly, I never really considered myself an artist. I'm a BSIT student, and 
+                 im not really into art. Taking GE ELEC 3 felt 
+                 like stepping into unfamiliar territory, and for the first few weeks, it was a pure
+                 airplane cockpit type of experience.
+                <p class="statement-text" style="margin-top:14px">
+                Then came the digital poster module. And something just clicked. I wasn't 
+                struggling to keep up, I was actually ahead. The layout decisions, the 
+                typography, choosing what goes where and why it felt natural in a way 
+                the other modules didn't. I didn't realize I already had those instincts 
+                until this class gave me a reason to use them.
+              </p>
+              <p class="statement-text" style="margin-top:14px">
+                That was the real takeaway for me. Not just that I can make a poster,
+                but that I actually <strong>can do this</strong>. Digital design is 
+                something I want to keep exploring beyond this course.
+              </p>
+              <div class="statement-quote">
+                <span class="sq-mark">"</span>
+                I didn't know I could do this. Now I do.
+                <span class="sq-mark">"</span>
+              </div>
+                <div class="statement-quote">
+                  <span class="sq-mark">"</span>
+                  Every element of art is a decision. Every decision is a voice.
+                  <span class="sq-mark">"</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════════════════
+           04 — MODULE OUTPUTS
+      ════════════════════════════════════════════ -->
+      <section id="modules" class="section">
+        <div class="section-header">
+          <div class="sh-left">
+            <span class="sh-num">04</span>
+            <div class="sh-title-group">
+              <h2 class="sh-title">MODULES</h2>
+              <span class="sh-sub">11 MODULE OUTPUTS</span>
+            </div>
+          </div>
+          <div class="sh-right"><span class="sh-count" id="mod-count">11 WORKS</span></div>
+        </div>
+        <div class="gallery-filters" id="gallery-filters">
+          <button class="gf-btn active" data-filter="all"><span class="gf-dot"></span>ALL</button>
+          <button class="gf-btn" data-filter="digital"><span class="gf-dot"></span>DIGITAL</button>
+          <button class="gf-btn" data-filter="drawing"><span class="gf-dot"></span>DRAWING</button>
+          <button class="gf-btn" data-filter="design"><span class="gf-dot"></span>DESIGN</button>
+          <button class="gf-btn" data-filter="photo"><span class="gf-dot"></span>PHOTO</button>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </section>
+
+      <!-- ════════════════════════════════════════════
+           05 — PROCESS DOCUMENTATION
+      ════════════════════════════════════════════ -->
+      <section id="process" class="section">
+        <div class="section-header">
+          <div class="sh-left">
+            <span class="sh-num">05</span>
+            <div class="sh-title-group">
+              <h2 class="sh-title">PROCESS</h2>
+              <span class="sh-sub">CREATIVE DOCUMENTATION</span>
+            </div>
+          </div>
+          <div class="sh-right"><div class="sh-tag">3 WORKS DOCUMENTED</div></div>
+        </div>
+        <div class="process-list" id="process-list"></div>
+      </section>
+
+      <!-- ════════════════════════════════════════════
+           06 — CONTACT
+      ════════════════════════════════════════════ -->
+      <section id="contact" class="section">
+        <div class="section-header">
+          <div class="sh-left">
+            <span class="sh-num">06</span>
+            <div class="sh-title-group">
+              <h2 class="sh-title">CONTACT</h2>
+              <span class="sh-sub">GET IN TOUCH</span>
+            </div>
+          </div>
+          <div class="sh-right"><div class="sh-tag green">AVAILABLE</div></div>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-left">
+            <div class="contact-heading">
+              <div class="ch-line1">REACH</div>
+              <div class="ch-line2">OUT<em>.</em></div>
+            </div>
+            <p class="contact-body">
+              Open for feedback, collaboration, and academic inquiries.
+              Response within 24 hours.
+            </p>
+            <div class="contact-links">
+              <a href="mailto:davesvillapa@email.com" class="cl-item">
+                <div class="cl-icon">@</div>
+                <div class="cl-info">
+                  <span class="cl-type">EMAIL</span>
+                  <span class="cl-val">davesvillapa@email.com</span>
+                </div>
+                <div class="cl-arrow">→</div>
+              </a>
+              <a href="#" class="cl-item">
+                <div class="cl-icon">ig</div>
+                <div class="cl-info">
+                  <span class="cl-type">INSTAGRAM</span>
+                  <span class="cl-val">@davesandrew</span>
+                </div>
+                <div class="cl-arrow">→</div>
+              </a>
+              <a href="#" class="cl-item">
+                <div class="cl-icon">🏫</div>
+                <div class="cl-info">
+                  <span class="cl-type">SCHOOL</span>
+                  <span class="cl-val">University of Eastern Pangasinan</span>
+                </div>
+                <div class="cl-arrow">→</div>
+              </a>
+            </div>
+          </div>
+          <div class="contact-right">
+            <div class="vp-header standalone"><span class="vp-icon">◈</span>SEND A MESSAGE</div>
+            <div class="contact-form" id="contact-form">
+              <div class="cf-group">
+                <label class="cf-label">// YOUR NAME</label>
+                <input type="text" class="cf-input" placeholder="Enter your name..." />
+              </div>
+              <div class="cf-group">
+                <label class="cf-label">// EMAIL ADDRESS</label>
+                <input type="email" class="cf-input" placeholder="email@address.com" />
+              </div>
+              <div class="cf-group">
+                <label class="cf-label">// INQUIRY TYPE</label>
+                <div class="cf-select-row">
+                  <button class="cf-pill active" data-val="feedback">Feedback</button>
+                  <button class="cf-pill" data-val="collab">Collab</button>
+                  <button class="cf-pill" data-val="academic">Academic</button>
+                  <button class="cf-pill" data-val="other">Other</button>
+                </div>
+              </div>
+              <div class="cf-group">
+                <label class="cf-label">// MESSAGE</label>
+                <textarea class="cf-input cf-textarea" placeholder="Write your message here..."></textarea>
+              </div>
+              <button class="btn-primary full" id="deploy-btn">
+                <span class="btn-corner tl"></span>
+                <span class="btn-corner br"></span>
+                SEND MESSAGE
+                <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- BOTTOMBAR -->
+  <footer id="bottombar">
+    <div class="bb-left">
+      <span class="bb-text">GE ELEC 3 // PORTFOLIO v1.0</span>
+      <span class="bb-sep">|</span>
+      <span class="bb-text" id="bb-section">COVER PAGE</span>
+    </div>
+    <div class="bb-center">
+      <div class="bb-pips" id="bb-pips">
+        <span class="bp active"></span><span class="bp"></span><span class="bp"></span>
+        <span class="bp"></span><span class="bp"></span><span class="bp"></span>
+      </div>
+    </div>
+    <div class="bb-right">
+      <span class="bb-text">DAVES ANDREW VILLAPA © 2024</span>
+    </div>
+  </footer>
+
+  <!-- MODULE DETAIL MODAL -->
+  <div id="modal-overlay">
+    <div id="modal-box">
+      <button id="modal-close">
+        <svg width="10" height="10" viewBox="0 0 10 10"><path d="M1 1l8 8M9 1l-8 8" stroke="currentColor" stroke-width="1.5"/></svg>
+        ESC
+      </button>
+
+      <!--
+        ════════════════════════════════════════════════════════════
+        📸 WHERE TO INSERT YOUR MODULE PHOTOS
+        ────────────────────────────────────────────────────────────
+        The #modal-art div below shows a generated SVG placeholder.
+        To replace it with your real artwork photo for any module:
+
+        1. Create an  /images/  folder next to index.html
+        2. Drop your photo in: e.g.  images/mod01.jpg
+
+        3. In app.js, find the MODULES array entry for that module.
+           Add a  photo  property:
+             photo: 'images/mod01.jpg'
+
+        4. The modal will automatically use your photo instead of
+           the SVG placeholder. Recommended: 600×400 px minimum.
+
+        You can also replace the profile photo on the Statement page:
+          In index.html find id="stmt-avatar" and swap the div for:
+          <img src="images/profile.jpg" class="profile-photo" alt="Your Name"/>
+        ════════════════════════════════════════════════════════════
+      -->
+      <div id="modal-art"></div>
+
+      <div id="modal-info">
+        <div id="modal-tag-line">
+          <span id="modal-num"></span>
+          <span id="modal-tag"></span>
+        </div>
+        <h2 id="modal-title"></h2>
+        <p id="modal-desc"></p>
+        <div id="modal-meta">
+          <div class="mm-item"><span class="mm-label">MEDIUM</span><span class="mm-val" id="modal-medium"></span></div>
+          <div class="mm-item"><span class="mm-label">TOOLS</span><span class="mm-val" id="modal-tools"></span></div>
+          <div class="mm-item"><span class="mm-label">WEEK</span><span class="mm-val" id="modal-week"></span></div>
+          <div class="mm-item"><span class="mm-label">STATUS</span><span class="mm-val green">COMPLETE</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROCESS LIGHTBOX -->
+  <div id="proc-lightbox">
+    <button id="proc-lightbox-close">
+      <svg width="10" height="10" viewBox="0 0 10 10"><path d="M1 1l8 8M9 1l-8 8" stroke="currentColor" stroke-width="1.5"/></svg>
+      ESC
+    </button>
+    <img id="proc-lightbox-img" src="" alt="" />
+    <div id="proc-lightbox-label"></div>
+  </div>
+
+  <!-- KILL FEED -->
+  <div id="killfeed">
+    <div class="kf-item" style="animation-delay:0s">Module 01 complete <span class="kf-red">✦</span></div>
+    <div class="kf-item" style="animation-delay:2s">11 works submitted</div>
+    <div class="kf-item" style="animation-delay:4s">Portfolio ready <span class="kf-red">✦</span></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
